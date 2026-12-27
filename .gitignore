@@ -1,0 +1,20 @@
+.env
+
+# Secrets
+.env
+.env.*
+
+# Java / Maven
+target/
+*.class
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
